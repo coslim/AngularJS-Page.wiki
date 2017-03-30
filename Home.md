@@ -1,3 +1,3 @@
 Welcome to the AngularJS-Page wiki!
 
- AngularJS  page ！
+ AngularJS  page !
